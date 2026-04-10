@@ -1,0 +1,19 @@
+:root {
+  --theme-elevation-0: #f6f4ee;
+  --theme-elevation-50: #f0ece1;
+  --theme-elevation-100: #e7dfd0;
+  --theme-elevation-150: #dccfb7;
+  --theme-elevation-200: #cfbd9d;
+  --theme-elevation-300: #b79868;
+  --theme-elevation-400: #8c6e3b;
+  --theme-elevation-500: #684d22;
+  --theme-elevation-600: #463212;
+  --theme-elevation-700: #2e200c;
+  --theme-success-500: #166050;
+  --theme-warning-500: #a26419;
+  --theme-error-500: #a82f3f;
+}
+
+html[data-theme="dark"] {
+  --theme-bg: #17110d;
+}
